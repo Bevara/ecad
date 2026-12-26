@@ -1,0 +1,68 @@
+{
+    "name": "ecad",
+    "version": "1.0.0",
+    "description": "Chip and circuit board viewer (GDSII, OASIS, Gerber, Excellon)",
+    "filters": [
+        "ecaddec"
+    ],
+    "help": "This filter draws the files that chips and printed circuit boards are made from, as one picture whose longest side is 2048 pixels: the masks of a chip in GDSII or OASIS, all layers together; one layer of a board in Gerber; its holes in Excellon.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://bevara.ddns.net/sources/ecad.accessor",
+    "filter_source": {
+        "ecaddec": "dec_ecad.c"
+    },
+    "extension": {
+        "gds": "img",
+        "gds2": "img",
+        "gds.gz": "img",
+        "oas": "img",
+        "oas.gz": "img",
+        "gbr": "img",
+        "ger": "img",
+        "gtl": "img",
+        "gbl": "img",
+        "gts": "img",
+        "gto": "img",
+        "gbo": "img",
+        "gtp": "img",
+        "gbp": "img",
+        "gko": "img",
+        "gm1": "img",
+        "pho": "img",
+        "art": "img",
+        "drl": "img",
+        "xln": "img",
+        "exc": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "GDSII (published stream format), OASIS (SEMI P39), Gerber (specification published by Ucamco) and Excellon: no patent on reading them is known to us",
+        "checked": "2026-12-26"
+    },
+    "formats": [
+        "GDSII",
+        "OASIS",
+        "Gerber RS-274X",
+        "Excellon"
+    ]
+}
